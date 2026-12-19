@@ -108,4 +108,4 @@ Python, TensorFlow / Keras, scikit-learn, pandas, matplotlib, seaborn, OpenCV, S
 ## Author
 
 Ronak Patidar
-[LinkedIn](PASTE-LINK-HERE) | [GitHub](https://github.com/ronku89)
+[LinkedIn](www.linkedin.com/in/ronak-patidar101) | [GitHub](https://github.com/ronku89)
