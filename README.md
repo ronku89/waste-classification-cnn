@@ -1,9 +1,9 @@
 # Smart Waste Classifier
+![App screenshot](assets/web_app_screenshot.png)
 
 An end-to-end computer vision project: classify a photo of a waste item into one of 9 categories with deep learning. It compares a CNN built from scratch against two transfer-learning models, explains the predictions with Grad-CAM, and ships the result as a small web app.
 
 **Live demo:** [Open the App](https://waste-classification-cnn-mnu6zylj9tt2trrytvwmd4.streamlit.app/)
-
 > The demo app sleeps when nobody has visited for a while. If you see a sleep screen, click the button to wake it up (takes 1-2 minutes).
 
 ## Why this problem
