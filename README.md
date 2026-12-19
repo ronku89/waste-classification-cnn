@@ -103,3 +103,9 @@ Open the notebook in Google Colab, switch the runtime to GPU and run the cells f
 ## Tech stack
 
 Python, TensorFlow / Keras, scikit-learn, pandas, matplotlib, seaborn, OpenCV, Streamlit, Google Colab
+
+
+## Author
+
+Ronak Patidar
+[LinkedIn](PASTE-LINK-HERE) | [GitHub](https://github.com/ronku89)
